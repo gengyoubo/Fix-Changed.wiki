@@ -1,0 +1,2 @@
+Are you experiencing No model for layer changed:dark_latex_wolf_partial#main in the crash screen?
+If yes, please go to https://github.com/LtxProgrammer/Changed-Minecraft-Mod/issues, if no please go to https://github.com/gengyoubo/Public-Development- Institute/issues
